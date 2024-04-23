@@ -1,13 +1,9 @@
 # ITEM 1.A Team
-Group 2:
+Group 8:
 
 Vanessa Rodriguez
 
 Noor Ashfaq
-
-Kunal Bhutani
-
-Nick Schmidt
 
 # ITEM 1.B: Updated Design Document
 
