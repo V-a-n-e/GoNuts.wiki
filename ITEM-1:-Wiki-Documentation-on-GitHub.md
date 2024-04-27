@@ -112,4 +112,29 @@ End of the Project:
 
 ## ITEM 1.G.1 App Testing 
 
+Main screen:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/1df1273d-e7da-47b5-921a-d0fc3e93c7ab)
+
+Entering email for login/create account:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/5a81aa92-13b1-424c-a186-e632e63337a6)
+
+Entering password for login/create account:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/d4011a89-5e43-4581-851e-2a3c4774f3d6)
+
+Created account:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/b311daae-6f5c-4f43-b40e-3cf5ca8588c9)
+
+Logged in:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/44e611d1-ffc4-4cde-bc56-d92258e2aa81)
+
+Starting to play and move a bit:
+
+<img width="593" alt="Screen Shot 2024-04-27 at 4 36 27 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/50e927e5-e730-4198-91a8-9ac03af6a6ed">
+
+Slime catching up:
+
+<img width="607" alt="Screen Shot 2024-04-27 at 4 50 14 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/bbef626d-a1f4-4bfc-882a-5f00f8f04d72">
+
+
+
 ## ITEM 1.G.2 Database Testing 
