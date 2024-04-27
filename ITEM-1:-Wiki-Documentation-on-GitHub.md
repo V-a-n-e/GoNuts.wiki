@@ -60,7 +60,9 @@ Final Scrum/Kanban board:
 
 - At the start of the Project:
 <img width="965" alt="UML" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/edc3850d-b91d-4a4c-805a-36e6b53796f8">
-_ After the Project:
+
+- After the Project:
+<img width="751" alt="Screen Shot 2024-04-27 at 5 19 34 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/2079eb3e-af8f-4122-b6ce-fe6bd94b6207">
 
 
 # ITEM 1.E: JUnit Test Cases
