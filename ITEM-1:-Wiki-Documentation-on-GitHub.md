@@ -16,6 +16,7 @@ Noor Ashfaq
 
 
 # ITEM 1.B: Updated Design Document
+https://drive.google.com/file/d/1cjJZ05TYlL0QKH6rUWHYzhoZv0UiDlEH/view?usp=sharing
 
 # ITEM 1.C: Completion Discussion 
 
