@@ -59,6 +59,8 @@ As mentioned above there were some changes from the approved design document inc
 
 (Wanted to mention the application was working fine but when both of our codes combined the app was not running but the Test cases still worked. I restarted the app from scratch and here it is: https://github.com/V-a-n-e-s-s-a/MyApplication)
 
+## Resources
+
 Creating a xml file:
 
     https://developer.android.com/studio/write/layout-editor#:~:text=Use%20Android%20Studio's%20main%20menu,-In%20the%20Project&text=In%20the%20main%20menu%2C%20select,Finish%20to%20create%20the%20layout.
