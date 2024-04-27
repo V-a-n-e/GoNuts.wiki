@@ -53,6 +53,9 @@ As mentioned above there were some changes from the approved design document inc
 - There is no longer acorns scattered throughout the map for the squirrel to collect
 - Buttons are not used to control the squirrel, the game is touch screen so that the player drags the squirrel through the maze
 
+Final Scrum/Kanban board:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/f2517290-b25d-414e-93b2-19f7c11c71ed)
+
 # ITEM 1.D: CODE Design: UML Class Hierarchy Diagram 
 
 # ITEM 1.E: JUnit Test Cases
