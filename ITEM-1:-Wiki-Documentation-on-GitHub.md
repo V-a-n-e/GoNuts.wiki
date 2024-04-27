@@ -129,7 +129,7 @@ Logged in:
 
 Starting to play and move a bit:
 
-<img width="800" alt="Screen Shot 2024-04-27 at 4 36 27 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/50e927e5-e730-4198-91a8-9ac03af6a6ed">
+<img width="900" alt="Screen Shot 2024-04-27 at 4 36 27 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/50e927e5-e730-4198-91a8-9ac03af6a6ed">
 
 Slime catching up:
 
