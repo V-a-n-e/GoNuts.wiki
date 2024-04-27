@@ -137,6 +137,10 @@ Slime catching up:
 
 <img width="900" alt="Screen Shot 2024-04-27 at 4 50 14 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/bbef626d-a1f4-4bfc-882a-5f00f8f04d72">
 
+Lives going down, score going up:
+<img width="900" alt="Screen Shot 2024-04-27 at 7 28 01 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/8a88aadb-0877-41f1-97b9-e257c1ab74ba">
+
+
 Leaderboard when game is over:
 
 <img width="900" alt="Screen Shot 2024-04-27 at 6 19 13 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/abf9857d-fa37-4656-a986-e4a17af69f42">
