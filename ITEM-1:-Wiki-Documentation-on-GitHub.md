@@ -142,3 +142,26 @@ Leaderboard when game is over:
 
 
 ## ITEM 1.G.2 Database Testing 
+Before results of Authentication:
+
+
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/9175f857-0dbd-4207-8a69-34e384401f94)
+
+After results of Authentication:
+
+For Create Account:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/f922e2f9-d84c-4c29-ae34-89026d42f74b)
+
+For Login:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/1677a2db-3d6a-4da8-9303-450719b154a2)
+
+For Leaderboard:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/155921c4-3df6-46d5-9d77-9216a87dd2e2)
+
+Before Results for Database:
+
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/99805259-8e62-49f8-9ad5-b46501de4ce4)
+
+
+After Results for Database:
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/6b6a5ac8-b3e5-43f8-ba10-9a7e36d259dd)
