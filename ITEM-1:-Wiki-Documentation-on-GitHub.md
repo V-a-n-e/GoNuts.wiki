@@ -18,6 +18,34 @@ Noor Ashfaq
 # ITEM 1.B: Updated Design Document
 https://drive.google.com/file/d/1cjJZ05TYlL0QKH6rUWHYzhoZv0UiDlEH/view?usp=sharing
 
+
+
+    Check in one: Fix interfaces(too many), UML diagram, and game logic (make it simpler)
+    - less interfaces (Get rid of: select level screen, menu screen, how to play screen, 3 foxes, fox ability to chase, slime abilities, pause screen, you lose screen, victory screen)
+    - missing UML class diagram
+    - fix Concept Summary (should be edited based on new concept (no longer mentions slime abilities or fox ability to chase))
+    - fix Application Cost and Projected Success (explain charge for development or cost to customers)
+    - fix Use Case diagrams (should reflect the interfaces, idea behind to game)
+    - fix Testing (need to discuss Unit and Integration testing)
+    - Schedule (done on Github(not trello))
+    - fix Dependencies (add cloud and learning database)
+
+    Check in two: Fix interfaces(make even more eimpler), UML diagram, and add UML classes diagram
+    - less interfaces (get rid of start button on home screen and put buttons for login and create account instead, added 3 lives to the squirrel and arrow buttons that control the squirrel, fox should not throw slime diagonally, leaderboard appears at the end of the game(whether player wins or loses))
+    - fix UML diagram (should relect new interfaces and game logic)
+    - missing UML class diagram (classes for coding)
+
+    Check in three: Fix Github Project and UML classes diagram(needs more functions(ie. for Fox class) and edit names of classes)
+    - fix UML class diagram (classes like the fox class need more functions and add Activity at the end of the classes' names)
+    - edit Github issues board (add labels, milestones, description, images, assignments, etc.)
+
+    Check in four: Fix class names and get rid of Door class and input that information into Maze
+    - fix UML class diagram (classes should have Activity at the end if it involves interface: Leaderboard, Login, and Create Account)
+
+Besides these changes from the earlier stages, there have been new changes throughout the development of the app:
+- The maze layout looks different and is randomly generated (3 times total) whether the squirrel loses a life when is hit by the slime or is able to reach the acorn(end of the maze)
+
+
 # ITEM 1.C: Completion Discussion 
 
 # ITEM 1.D: CODE Design: UML Class Hierarchy Diagram 
