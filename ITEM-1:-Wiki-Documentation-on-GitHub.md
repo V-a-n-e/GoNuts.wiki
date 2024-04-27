@@ -71,23 +71,22 @@ Results of running each JUnit Test Case:
 - MainActivityTest :
 <img width="946" alt="Maina" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/b2ce36b0-7005-4cfd-ab51-00173a56c167">
 
-- LoginActivityTe
+- LoginActivityTest :
 <img width="959" alt="logina" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/21fc5fe3-356a-4aeb-8171-004844ce339e">
-st :
+
 
 - CreateAccountActivityTest :
 <img width="1408" alt="createa" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/95c5f5e3-5347-450d-8b23-949ee64bf646">
 
-- LeaderboardActivityT
+- LeaderboardActivityTest :
 <img width="1198" alt="leaderboarda" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/4c75c89f-d8bd-4070-ac98-b6ef74b62390">
-est :
 
-- FirestoceAccessTest :
+
+- FirestoreAccessTest :
 <img width="1431" alt="firea" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/8181e56c-2eb5-4cdc-8532-10c4a608db6f">
 
 - MazeTest :
 <img width="962" alt="mazea" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/060388d1-0444-4beb-8776-1d136613684d">
-
 
 - GameTest :
 <img width="1418" alt="gamea" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/14327b44-8c37-4fc2-917a-fb61354b77e3">
