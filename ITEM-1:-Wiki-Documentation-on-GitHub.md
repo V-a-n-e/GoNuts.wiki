@@ -92,6 +92,21 @@ Results of running each JUnit Test Case:
 <img width="1418" alt="gamea" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/14327b44-8c37-4fc2-917a-fb61354b77e3">
 
 # ITEM 1.F: Issues Tracking Screen Shots + Presence on GitHub
+Beginning of the Project:
+
+<p align="center">
+<img src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/fb1f4d92-b2e5-447b-ac69-74c10c88eea5" width=700 height=500>
+</p>
+
+Middle of the Project:
+
+<p align="center">
+<img src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/fde3fe5a-7240-4e86-894c-a79742bdbeeb" width=700 height=400>
+</p>
+
+End of the Project:
+
+![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/f2517290-b25d-414e-93b2-19f7c11c71ed)
 
 # ITEM 1.G: System Level Testing:
 
