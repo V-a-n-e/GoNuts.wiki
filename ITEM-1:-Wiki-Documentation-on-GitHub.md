@@ -129,13 +129,14 @@ Logged in:
 
 Starting to play and move a bit:
 
-<img width="593" alt="Screen Shot 2024-04-27 at 4 36 27 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/50e927e5-e730-4198-91a8-9ac03af6a6ed">
+<img width="800" alt="Screen Shot 2024-04-27 at 4 36 27 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/50e927e5-e730-4198-91a8-9ac03af6a6ed">
 
 Slime catching up:
 
 <img width="607" alt="Screen Shot 2024-04-27 at 4 50 14 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/bbef626d-a1f4-4bfc-882a-5f00f8f04d72">
 
 Leaderboard when game is over:
+
 <img width="495" alt="Screen Shot 2024-04-27 at 6 19 13 AM" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/abf9857d-fa37-4656-a986-e4a17af69f42">
 
 
