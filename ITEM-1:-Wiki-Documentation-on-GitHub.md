@@ -55,6 +55,8 @@ As mentioned above there were some changes from the approved design document inc
 - There is no longer acorns scattered throughout the map for the squirrel to collect
 - Buttons are not used to control the squirrel, the game is touch screen so that the player drags the squirrel through the maze
 
+(Wanted to mention the application was working fine but when both of our codes combined the app was not running but the Test cases still worked. I restarted the app from scratch and here it is: https://github.com/V-a-n-e-s-s-a/MyApplication)
+
 Final Scrum/Kanban board:
 ![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/f2517290-b25d-414e-93b2-19f7c11c71ed)
 
