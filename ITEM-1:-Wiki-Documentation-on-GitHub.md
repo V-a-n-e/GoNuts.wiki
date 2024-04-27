@@ -54,8 +54,47 @@ As mentioned above there were some changes from the approved design document inc
 - The fox does not move, the slime is trying to target the squirrel as he navigates to find the acorn
 - There is no longer acorns scattered throughout the map for the squirrel to collect
 - Buttons are not used to control the squirrel, the game is touch screen so that the player drags the squirrel through the maze
+- Squirrel is represented by a brown square
+- Slime is represented by an orange circle
 
 (Wanted to mention the application was working fine but when both of our codes combined the app was not running but the Test cases still worked. I restarted the app from scratch and here it is: https://github.com/V-a-n-e-s-s-a/MyApplication)
+
+Creating a xml file:
+
+    https://developer.android.com/studio/write/layout-editor#:~:text=Use%20Android%20Studio's%20main%20menu,-In%20the%20Project&text=In%20the%20main%20menu%2C%20select,Finish%20to%20create%20the%20layout.
+
+Using intent to go from one activity to another
+
+    https://www.youtube.com/watch?v=tZvjSl9dswg
+
+Custom Textview
+
+    https://stackoverflow.com/questions/3496269/how-to-put-a-border-around-an-android-textview
+
+Custom EditText:
+
+    https://www.youtube.com/watch?v=C4Ed3igyT7Q
+    https://www.youtube.com/watch?v=V0AETAjxqLI
+    https://stackoverflow.com/questions/22712197/add-spaces-before-text-you-entered-in-edittext
+
+Recycler and ListView differences:
+
+    https://medium.com/@zelii/differences-between-listview-and-recyclerview-f04c20ad10f7#:~:text=RecyclerView%20and%20ListView%20are%20useful,use%20for%20basic%20list%20layouts.
+
+Examples of Listview
+
+    https://www.youtube.com/watch?v=BT8dKLAOvYM
+    https://www.youtube.com/watch?v=aUFdgLSEl0g
+
+Idea for implementing Maze:
+
+    https://www.youtube.com/watch?v=I9lTBTAk5MU
+
+JUnit4 Testing dependency and examples:
+
+    https://stackoverflow.com/questions/28843304/how-to-run-a-simple-junit4-test-in-android-studio-1-1
+    https://www.youtube.com/watch?v=zJuFYqnBcgQ&list=PLgCYzUzKIBE_ZuZzgts135GuLQNX5eEPk&index=4
+
 
 Final Scrum/Kanban board:
 ![Image](https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/f2517290-b25d-414e-93b2-19f7c11c71ed)
