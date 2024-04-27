@@ -67,6 +67,14 @@ Final Scrum/Kanban board:
 
 # ITEM 1.E: JUnit Test Cases
 
+Results of running each JUnit Test Case:
+- MainActivityTest :
+- LoginActivityTest :
+- CreateAccountActivityTest :
+- LeaderboardActivityTest :
+- FirestoceAccessTest :
+- MazeTest :
+- GameTest :
 # ITEM 1.F: Issues Tracking Screen Shots + Presence on GitHub
 
 # ITEM 1.G: System Level Testing:
