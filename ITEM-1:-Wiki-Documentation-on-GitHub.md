@@ -58,6 +58,11 @@ Final Scrum/Kanban board:
 
 # ITEM 1.D: CODE Design: UML Class Hierarchy Diagram 
 
+- At the start of the Project:
+<img width="965" alt="UML" src="https://github.com/V-a-n-e-s-s-a/GoNuts/assets/90715338/edc3850d-b91d-4a4c-805a-36e6b53796f8">
+_ After the Project:
+
+
 # ITEM 1.E: JUnit Test Cases
 
 # ITEM 1.F: Issues Tracking Screen Shots + Presence on GitHub
