@@ -45,8 +45,13 @@ https://drive.google.com/file/d/1cjJZ05TYlL0QKH6rUWHYzhoZv0UiDlEH/view?usp=shari
 Besides these changes from the earlier stages, there have been new changes throughout the development of the app:
 - The maze layout looks different and is randomly generated (3 times total) whether the squirrel loses a life when is hit by the slime or is able to reach the acorn(end of the maze)
 
-
 # ITEM 1.C: Completion Discussion 
+
+As mentioned above there were some changes from the approved design document including:
+- Less classes used
+- The fox does not move, the slime is trying to target the squirrel as he navigates to find the acorn
+- There is no longer acorns scattered throughout the map for the squirrel to collect
+- Buttons are not used to control the squirrel, the game is touch screen so that the player drags the squirrel through the maze
 
 # ITEM 1.D: CODE Design: UML Class Hierarchy Diagram 
 
