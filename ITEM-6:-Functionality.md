@@ -1,1 +1,1 @@
-func
+The application is currently fully functioning
