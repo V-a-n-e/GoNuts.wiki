@@ -10,16 +10,13 @@ Vanessa
   * Background
   * Interface Mockups
   * Design - Use Case Diagram
-
-Nick
   * Application Cost and Projected success
   * Design - Detailed Design
+  * Schedule
+
 
 Noor
   * Related Work
   * Frameworks/Services/Cloud/Backends
   * Testing
-
-Kunal
   * Dependencies
-  * Schedule
