@@ -3,12 +3,11 @@ Group 8:
 
 Vanessa Rodriguez
 
-* For Exercise 3 (Concept Summary, Audience/Customer, Background, Interface Mockups, Design - Use Case Diagram(s), Design - Detailed Design, Cost, and Schedule)
+* For Exercise 3 (Concept Summary, Audience/Customer, Background, Interface Mockups, Design - Use Case Diagram(s), Design - Detailed Design, Application Cost and Projected success, and Schedule)
 * Kept track of Weekly meetings (screenshots, updates on Github Projects)
 * Created the interfaces for the project
-* Created the xml layout and classes(with corresponding test classes) for MainActivity, LoginActivty, CreateAccountActivity, FirestoreAccess, and helped with the Maze and Game. 
+* Created the xml layout and classes(with corresponding test classes) for MainActivity, LoginActivity, CreateAccountActivity, FirestoreAccess, and helped with the Maze and Game. 
 * Organized the Wiki Documentation and issues board.
-
 
 Noor Ashfaq
 
